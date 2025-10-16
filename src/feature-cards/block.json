@@ -1,0 +1,33 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "zeezicht/feature-cards",
+  "version": "1.0.0",
+  "title": "Feature Cards",
+  "category": "zeezicht",
+  "icon": "grid-view",
+  "description": "Mooie feature cards met afbeelding en overlay tekst",
+  "keywords": ["cards", "features", "grid", "team"],
+  "textdomain": "zeezicht-blocks",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "attributes": {
+    "cards": {
+      "type": "array",
+      "default": []
+    },
+    "columns": {
+      "type": "number",
+      "default": 3
+    },
+    "showButton": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "supports": {
+    "align": ["wide", "full"],
+    "html": false
+  }
+}

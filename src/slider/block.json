@@ -1,0 +1,26 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "zeezicht/slider",
+  "version": "1.0.0",
+  "title": "Simple Slider",
+  "category": "zeezicht",
+  "icon": "images-alt2",
+  "description": "Een simpele, werkende image slider",
+  "keywords": ["slider", "gallery", "images", "carousel"],
+  "textdomain": "zeezicht-blocks",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "viewScript": "file:./view.js",
+  "attributes": {
+    "images": {
+      "type": "array",
+      "default": []
+    }
+  },
+  "supports": {
+    "align": ["wide", "full"],
+    "html": false
+  }
+}

@@ -1,0 +1,20 @@
+/* Hero Block - Editor Styles */
+
+.zeezicht-hero-editor {
+    padding: 2rem;
+    background: #f9f9f9;
+    border: 2px dashed #ddd;
+    border-radius: 8px;
+}
+
+.zeezicht-hero__title {
+    margin-bottom: 1rem;
+}
+
+.zeezicht-hero__subtitle {
+    margin-bottom: 1.5rem;
+}
+
+.zeezicht-hero__button-wrapper {
+    margin-top: 1rem;
+}

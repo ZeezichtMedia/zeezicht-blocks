@@ -1,0 +1,52 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "zeezicht/hero",
+  "version": "1.0.0",
+  "title": "Hero Sectie",
+  "category": "zeezicht",
+  "icon": "cover-image",
+  "description": "Hero sectie met titel, tekst en call-to-action knop",
+  "keywords": ["hero", "banner", "header"],
+  "textdomain": "zeezicht-blocks",
+  "attributes": {
+    "title": {
+      "type": "string",
+      "default": "Welkom bij Zeezicht"
+    },
+    "subtitle": {
+      "type": "string",
+      "default": "Jouw partner in professionele websites"
+    },
+    "buttonText": {
+      "type": "string",
+      "default": "Neem contact op"
+    },
+    "buttonUrl": {
+      "type": "string",
+      "default": "#contact"
+    },
+    "backgroundColor": {
+      "type": "string",
+      "default": "#0066cc"
+    },
+    "textColor": {
+      "type": "string",
+      "default": "#ffffff"
+    },
+    "alignment": {
+      "type": "string",
+      "default": "center"
+    }
+  },
+  "supports": {
+    "align": ["wide", "full"],
+    "spacing": {
+      "padding": true,
+      "margin": true
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./editor.css",
+  "style": "file:./style.css"
+}

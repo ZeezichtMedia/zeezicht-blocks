@@ -1,0 +1,125 @@
+/* Feature Cards - Frontend */
+.feature-cards {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.feature-cards-grid {
+    display: grid;
+    gap: 20px;
+    margin: 0;
+}
+
+.feature-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    min-height: 400px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-card-image {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.feature-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.feature-card-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.7) 70%, transparent 100%);
+    padding: 40px 30px;
+    transform: translateY(0);
+    transition: all 0.3s ease;
+}
+
+.feature-card:hover .feature-card-overlay {
+    background: rgba(0,0,0,0.7);
+}
+
+.feature-card-content {
+    position: relative;
+    z-index: 2;
+}
+
+.feature-card-content h3 {
+    color: #fff;
+    margin: 0 0 12px 0;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.feature-card-subtitle {
+    color: rgba(255,255,255,0.8);
+    margin: 0 0 8px 0;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.feature-card-description {
+    color: rgba(255,255,255,0.9);
+    margin: 0 0 20px 0;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.feature-card-button {
+    display: inline-block;
+    padding: 12px 28px;
+    background: #fff;
+    color: #333;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    margin-top: 15px;
+}
+
+.feature-card-button:hover {
+    background: #0693e3;
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(6, 147, 227, 0.4);
+}
+
+.feature-card-link {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 3;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .feature-cards-grid {
+        grid-template-columns: 1fr !important;
+        gap: 15px;
+    }
+    
+    .feature-card-content h3 {
+        font-size: 20px;
+    }
+    
+    .feature-card-overlay {
+        padding: 20px 15px;
+    }
+}
